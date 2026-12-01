@@ -8,10 +8,10 @@
   <a href="https://opensource.org/licenses/OFL-1.1"><img src="https://img.shields.io/badge/License-OFL_1.1-amber.svg" alt="License: OFL-1.1"></a>
   <a href="https://enisn.github.io/bengutas/"><img src="https://img.shields.io/badge/Live_Specimen-GitHub_Pages-brightgreen.svg" alt="Online Specimen"></a>
   <a href="#installation-and-web-integration"><img src="https://img.shields.io/badge/Formats-TTF_|_OTF_|_WOFF_|_WOFF2-blue.svg" alt="Formats"></a>
-  <a href="#dual-family-typeface-architecture"><img src="https://img.shields.io/badge/Version-v2.0.0_(Orkhon_Yay_Edition)-orange.svg" alt="Version v2.0.0"></a>
+  <a href="#dual-family-typeface-architecture"><img src="https://img.shields.io/badge/Version-v3.0.0_(Bengü_Stela_Edition)-orange.svg" alt="Version v3.0.0"></a>
 </p>
 
-**Bengü Taş** (*Bengutas*) is an open-source, dual-family typographic system inspired by the 8th-century epigraphic stone inscriptions of the Orkhon Valley (*Kül Tigin*, *Bilge Khagan*, and *Tonyukuk* stelae). Re-engineered in **V2.0** from paleographic analysis of the original stelae and rubbings, it unites the two signature gestures of Old Turkic stone carving—**taut composite-bow (*yay*) curves** and **razor-sharp 35°–42° acute chisel V-notches**—into a monumental modern Latin typeface.
+**Bengü Taş** (*Bengutas*) is an open-source, dual-family typographic system inspired by the 8th-century epigraphic stone inscriptions of the Orkhon Valley (*Kül Tigin*, *Bilge Khagan*, and *Tonyukuk* stelae). Re-engineered in **V3.0 ("Bengü Stela")**, it pairs **~1.45:1 archaic iron-chisel trench contrast** and **taut bowed-stone composite-bow (*yay*) facets** with protruding Orkhon spear-stems, `4°`-pitched arms, tall stele proportions, and OpenType kerning across both families.
 
 > *Öd Teŋri yasar, kisi ogli qop ölgeli törümis.*  
 > *"Time is ordained by Heaven; mortal man is born only to pass away."*  
@@ -30,43 +30,40 @@ An interactive type specimen with live font switching, variable size/tracking/le
 
 Bengutas is built as a complementary two-part system engineered for high-contrast display titles and sustained editorial reading:
 
-| Family | Classification | Intended Use | Distinctive V2 Traits |
+| Family | Classification | Intended Use | Distinctive V3 Traits |
 | :--- | :--- | :--- | :--- |
-| **Bengutas Display** | Epigraphic Lapidary | Titles, Headers, Posters, Game UI Badges, Brand Identity | Taut composite-bow (*yay*) quadratic curves (`O, C, D, G, B, P, R, S, U`), pointed stela-arch crests, deep 35°–42° acute chisel V-notches & barbs (`E, F, H, K, L, M, N, T, Z`), diamond-chisel punctuation (`: ; .`), and automatic petite small-caps (`a–z`) with Turkish-aware `locl`. |
-| **Bengutas Sans** | Lapidary Grotesque | Body Copy, UI, Editorial, Lore Descriptions | Unified 36°–38° chisel stem heads (`A–Z, a–z`), 22–28 UPM acute V-notch ink-traps at stem junctions (`B, D, E, F, H, L, M, N, P, R`), taut *yay* bowed kick-legs (`K, R, k`), 45° diamond-chisel dots (`i, j, İ, Ö, Ü, ö, ü, : ; . ! ?`), angled chisel breves (`Ğ, ğ`), and strictly flat baselines (`y=800`). |
+| **Bengutas Display** | Epigraphic Lapidary | Titles, Headers, Posters, Game UI Badges, Brand Identity | **~1.45:1 iron-chisel trench contrast** (~100–102 UPM walls vs. ~68–72 UPM arches/bars), taut bowed-stone facets with sculpted chisel stops (`O, Q, C, G, U, S`), tall archaic stele stance, protruding Orkhon spear-stems (`+28–32 UPM`), disciplined `4°` rising Orkhon arms (`E, F, L, H`), yurt-peak `A`, diamond-chisel punctuation, optical petite small-caps (`a–z`) with Turkish-aware `locl`, and 766 OpenType kerning pairs. |
+| **Bengutas Sans** | Lapidary Grotesque | Body Copy, UI, Editorial, Lore Descriptions | Unified 36°–38° chisel stem heads (`A–Z, a–z`), 22–28 UPM acute V-notch ink-traps at stem junctions (`B, D, E, F, H, L, M, N, P, R`), taut *yay* bowed kick-legs (`K, R, k`), 45° diamond-chisel dots (`i, j, İ, Ö, Ü, ö, ü, : ; . ! ?`), angled chisel breves (`Ğ, ğ`), flat baselines (`y=800`), and 221 OpenType kerning pairs. |
 
 ---
 
-## 🏹 Orkhon Epigraphic Research & V2 Design System
+## 🏹 Orkhon Epigraphic Research & V3 Design System
 
-### Germanic Wood-Rune Polygons vs. Orkhon Stone Epigraphy
+### From Wood-Rune Polygons (V1) & Monoline Notches (V2) to Bengü Stela (V3)
 
-A common pitfall in "runic" typography is treating all ancient epigraphic scripts as 100% straight polygonal lines:
+1. **The Germanic Wood-Grain Trap (V1):** Early Germanic runes (*Elder Futhark*) were carved into wooden staves with horizontal grain, forcing strictly straight polygonal segments. Forcing `curves=False` onto rounded Latin letters in V1 produced a Germanic wood-rune look rather than Central Asian stone epigraphy.
+2. **The Monoline & Decorative-Notch Lesson (V2):** V2 introduced Orkhon *yay* curves, but stayed nearly monoline (`~1.04:1`) with single-segment quadratic `Q` ovals (`O` forming a blunt `146.6°` Gothic almond) and repeated deep V-notches (`B, D, P, R, E`) that clashed visually with smooth bowed lobes.
+3. **Bengü Stela — Archaic Steppe Stone Synthesis (V3):** The 8th-century Orkhon stelae (*Kül Tigin* AD 732, *Bilge Khagan* AD 735, *Tonyukuk* c. AD 716) unite **uncompromising granite severity** with **living steppe monumentality**. Avoiding both glossy Roman brush contrast (`2.15:1`) and clumsy wood-rune polygons, V3 carves letters with **~1.45:1 iron-chisel trench contrast**, **taut bowed-stone facets** meeting at crisp chisel-stop turns, **protruding spear-stems**, and **`4°` rising Orkhon arms**.
 
-1. **The Germanic Wood-Grain Constraint:** Early Germanic runes (*Elder Futhark*) were carved with a knife into wooden staves with horizontal wood grain. Carving horizontal bars or smooth curves across wood fibers splits the grain and causes adjacent cuts to flake out—forcing Germanic runes into strictly straight vertical and diagonal strokes. In Bengutas V1, forcing polygonal straight segments (`curves=False`) onto rounded letters (`O, C, D, G, B, P, R, S`) while keeping 90° orthogonal junctions on linear stems (`E, F, H, L, T`) inadvertently produced a Germanic wood-rune look rather than authentic Turkic stone epigraphy.
-2. **The Orkhon Stone & *Tamga* Tradition:** The 8th-century Orkhon script (*Kül Tigin* AD 732, *Bilge Khagan* AD 735, *Tonyukuk* c. AD 716) evolved from nomadic steppe **tamgas** (clan livestock brands forged in curved iron and pecked into rock petroglyphs) and was chiseled into fine-grained marble, limestone, and granite stelae. Because stone has no wood grain, Göktürk master carvers combined **taut composite-bow (*yay*) curves** with **deep 35°–42° acute chisel V-notches**.
+### Six Morphological Patterns of Bengutas Display V3
 
-### Six Morphological Patterns of Bengutas Display V2
-
-Paleographic inspection of the *Kül Tigin* and *Tonyukuk* stone rubbings and Vilhelm Thomsen's 1893 decipherment tables reveals six repeating morphological patterns that govern every glyph in **Bengutas Display V2**:
-
-| # | Morphological Pattern | Orkhon Stela Precedents | V2 Latin Glyph Implementation |
+| # | Morphological Pattern | Orkhon Stela Precedents | V3 Latin Glyph Implementation |
 | :--- | :--- | :--- | :--- |
-| **1** | **Taut Composite-Bow (*Yay*) Loops** | `𐰖` (*y¹*), `𐰉` (*b¹*), `𐰘` (*y²*) | Curved bowls (`D, B, P, R`) spring from the vertical spine at a deep 60-UPM acute notch and arch like a drawn steppe recurve bow (*yay*) under high tension before pinching back into the stem. |
-| **2** | **Pointed Stela-Arch Enclosures** | `𐱃` (*t¹*), `𐰣` (*n¹*), `𐰏` (*g²*), `𐰦` (*nt*), `𐰽` (*s¹*) | Enclosures and open arches (`O, Q, C, G, U, S, 0, 8`) use opposing quadratic bow curves meeting at a crisp pointed stela-arch crest at the crown (`y=72`) and base (`y=812`), with 38° barbed chisel hooks on open terminals. |
-| **3** | **Acute 35°–42° Stem-to-Branch V-Notches** | `𐰀` (*a/e*), `𐰃` (*ı/i*), `𐰇` (*ö/ü*), `𐰰` (*op*) | Branches never meet a vertical stem at a dead 90° Latin corner. Every arm and crossbar (`E, F, H, T, Y`) undercuts the vertical pillar with a deep 50–60 UPM acute V-notch (`35°–42°`), replicating the physical V-groove where an angled iron chisel strikes the main stem channel. |
-| **4** | **Upward & Downward *Tamga* Barbs** | `𐰞` (*l¹*), `𐰚` (*k²*), `𐰔` (*z*), `𐰡` (*lt*), `𐰴` (*q*) | Linear letters incorporate authentic Orkhon *tamga* signatures: the upward-kicking foot barb of `L` (`𐰞`), the acute upper slash + taut bowed kick-leg of `K` (`𐰚`), the pointed stela crowns and deep inner V-crotches of `M, N` (`𐰡, 𐰇`), and the double-barbed forward slash of `Z` (`𐰔`). |
-| **5** | **Diamond-Chisel Word Dividers** | `⁚` (Orkhon word separator) | Orkhon inscriptions separate words using twin vertical diamond-shaped chisel strikes (`⁚`). All punctuation dots (`. , : ; ! ? … · •`) and Turkish diacritic dots (`İ, Ö, Ü, i.loclTRK, ö, ü`) are sculpted as 45° diamond chisel strikes. |
-| **6** | **Petite Small-Caps & Turkish `locl`** | Monumental majuscule cadence | Lowercase `a–z` renders as `82%` height petite majuscules (`y=215..800`) with full *yay* bow curves and acute notches. Default `i` is dotless (`Village` → `VILLAGE`), while OpenType `locl` restores the diamond-dotted `i.loclTRK` for Turkic languages (`Bilge` → `BİLGE`). |
+| **1** | **Taut Bowed-Stone Facets & Chisel Stops** | `𐰖` (*y¹*), `𐱃` (*t¹*), `𐰣` (*n¹*), `𐰏` (*g²*) | `O, Q, C, G, U, 0` are carved with 8 taut bowed cubic facets meeting at sculpted chisel-stop shoulders (`~100–102 UPM` walls, `~68–72 UPM` vaults)—neither smooth Roman ovals nor flat CAD octagons. |
+| **2** | **Protruding Spear-Stems & Unified Bowls** | `𐰉` (*b¹*), `𐰘` (*y²*), `𐰽` (*s¹*) | Vertical stele spines (`B, D, E, F, K, L, N, P, R`) rise **`+28–32 UPM`** as proud chiseled spear-crowns above branch/bowl joins, while bowls emerge cleanly behind the shoulder without V2's hard-notch clash. |
+| **3** | **Disciplined `4°` Rising Orkhon Arms** | `𐰀` (*a*), `𐰃` (*i*), `𐰦` (*nt*) | Linear horizontal bars (`E, F, L`) and the bridge of `H` avoid sterile `0°` CAD horizontals, rising subtly by **`4°–5°`** in the gesture of Orkhon stone strokes, while `A` keeps its yurt-peak crossbar (`𐰉`). |
+| **4** | **Tall Stele Stance & *Tamga* Diagonals** | Monumental stelae shafts, `𐰚` (*k²*), `𐰔` (*z*) | Narrower, prouder vertical proportions (`y=58..816`) unite heavy stone downstrokes (`~98–102 UPM`) with firm upstrokes (`~72–80 UPM`) across `A, K, M, N, V, W, X, Y, Z`. |
+| **5** | **Diamond-Chisel Word Dividers** | `⁚` (Orkhon word separator) | All punctuation dots (`. , : ; ! ? … · •`) and Turkish diacritic dots (`İ, Ö, Ü, i.loclTRK, ö, ü`) are sculpted as 45° diamond chisel strikes, paired with yurt-roof circumflexes (`Â, Î, Û`) and *yay* V-breves (`Ğ, ğ`). |
+| **6** | **Optical Petite Small-Caps, `locl` & `kern`** | Monumental majuscule cadence | Lowercase `a–z` renders as optically widened petite majuscules (`86%` width, `80.5%` height, `+6 UPM` stroke compensation) with Turkish `locl` (`i.loclTRK`), backed by **766 OpenType kerning pairs** (`GPOS` + legacy `kern`). |
 
-### How Bengutas Sans V2 Preserves Body-Copy Readability with Orkhon DNA
+### How Bengutas Sans Preserves Body-Copy Readability with Orkhon DNA
 
-While **Bengutas Display V2** is built for monumental headlines, **Bengutas Sans V2** translates the same Orkhon chisel and *yay* vocabulary into a clean grotesque engineered for long-form editorial copy and 12px–16px UI labels:
+While **Bengutas Display V3** is built for monumental headlines, **Bengutas Sans** translates the same Orkhon chisel and *yay* vocabulary into a clean grotesque engineered for long-form editorial copy and 12px–16px UI labels:
 
 1. **Unified 36°–38° Chisel Stem Heads:** Every vertical stem across uppercase (`B, D, E, F, H, I, J, K, L, M, N, P, R, U`) and lowercase ascenders/stems (`b, d, h, k, l, i, j, m, n, p, q, r, u, ı`) shares a consistent lapidary chisel bevel at its top entry while landing on a **100% flat `y=800` baseline** so the eye tracks effortlessly across lines of text.
 2. **22–28 UPM Acute V-Notch Ink-Traps:** Where horizontal arms, bowls, or diagonals meet a vertical stem (`B, D, E, F, H, L, M, N, P, R, T, b, d, h, m, n, p, r`), a subtle 22–28 UPM acute V-notch echoes the Orkhon chisel groove while functioning as an optical **typographic ink-trap** that prevents dark pixel/ink clumping at small point sizes.
 3. **Taut *Yay* Kick-Legs & Restrained Micro-Barbs:** `K`, `R`, and `k` feature taut composite-bow (*yay*) kick-legs, while linear arms (`E, F, G, L, T, Z, z, 2, 5, 7`) carry restrained 14–18 UPM Orkhon micro-barbs that never drop below the baseline.
-4. **45° Diamond-Chisel Dots (`⁚`) & Angled Chisel Breves:** All dots on `i, j, İ, Ö, Ü, ö, ü` and punctuation (`. : ; ! ? … · • ÷`) use 45° lapidary diamond chisel strikes instead of generic circular blobs, paired with angled chisel-cut breves on `Ğ` and `ğ` and broken chevron cedillas on `Ç, Ş, ç, ş`.
+4. **45° Diamond-Chisel Dots (`⁚`), Angled Breves & Kerning:** Dots on `i, j, İ, Ö, Ü, ö, ü` and punctuation use 45° lapidary diamond chisel strikes, paired with angled chisel-cut breves on `Ğ, ğ`, broken chevron cedillas on `Ç, Ş, ç, ş`, and **221 OpenType kerning pairs** (`GPOS` + `kern`) for smooth editorial rhythm.
 
 ---
 
@@ -90,18 +87,22 @@ Released under the **SIL Open Font License 1.1**, Bengutas carries that 1,300-ye
 
 ```
 bengutas/
-├── bengutas.pen          # Single Source of Truth: V2 Display & Sans master glyph vectors
 ├── build.sh              # One-step compiler, packager, and local installer
 ├── dist/                 # Ready-to-use production binaries
 │   ├── ttf/              # TrueType format (.ttf) — Display, Display TR, Sans (Regular & Bold)
 │   ├── otf/              # OpenType format (.otf)
 │   └── web/              # Web formats (.woff, .woff2)
 ├── docs/                 # Interactive specimen hosted via GitHub Pages
-│   ├── banner.png        # V2 typographic hero banner
+│   ├── banner.png        # V3 typographic hero banner
 │   ├── bengutas-fonts.zip# Complete downloadable font bundle
 │   └── index.html        # Live web studio, Orkhon research showcase & 157-glyph inspector
-├── src/                  # FontForge Python compilation pipeline
-│   └── build.py          # Parses bengutas.pen, builds Regular/Bold & OpenType locl tables
+├── src/                  # Multi-SVG Source of Truth & FontForge compilation pipeline
+│   ├── glyphs/
+│   │   ├── display/      # 158 master SVG files (157 encoded + i.loclTRK)
+│   │   └── sans/         # 157 master SVG files
+│   ├── metrics.json      # Advance widths, vertical metrics, Bold deltas & small-cap weight rules
+│   ├── kerning.json      # OpenType kerning pairs for Display (766) & Sans (221)
+│   └── build.py          # Compiles Regular/Bold, OpenType locl/ccmp/kern tables & binaries
 ├── CHANGELOG.md          # Release history
 ├── LICENSE               # SIL Open Font License 1.1
 └── README.md
@@ -155,17 +156,17 @@ Browsers, Word, InDesign, and Affinity honor the `lang` attribute automatically.
 
 ---
 
-## 🛠️ Building Fonts from Source (`bengutas.pen`)
+## 🛠️ Building Fonts from Source (Multi-SVG + JSON)
 
-`bengutas.pen` is the **Single Source of Truth** for all 157 vector glyphs in both typeface families.
+Individual `1000×1000` `viewBox` SVG files in `src/glyphs/` paired with `src/metrics.json` and `src/kerning.json` serve as the **Source of Truth** for all 158 Display and 157 Sans master glyphs.
 
-### Visual Glyph Matrices (`pen.dev` / Pencil)
-The design file contains two master glyph tables:
-1. **`Bengutas Display`**: V2 Orkhon composite-bow (*yay*) and acute chisel-notch master glyphs (`A–Z`, `a–z` petite small-caps, 18 Turkish diacritics, numerals `0–9`, and 77 epigraphic symbols).
-2. **`Bengutas Sans`**: Lapidary grotesque master glyphs with double-chisel terminals and grounded flat baselines.
+### Editable Per-Glyph SVG Masters
+Each glyph lives in its own vector file (for example `src/glyphs/display/U+0041_A.svg` or `src/glyphs/display/i.loclTRK.svg`) so individual letters can be edited directly in Inkscape, Illustrator, or Figma and tracked cleanly in Git diffs:
+1. **`src/glyphs/display/`**: V3 *"Bengü Stela"* archaic Orkhon stone master glyphs (`A–Z`, `a–z` petite small-caps, 18 Turkish diacritics, numerals `0–9`, 77 epigraphic symbols, and `i.loclTRK`).
+2. **`src/glyphs/sans/`**: Lapidary grotesque master glyphs with double-chisel terminals, ink-traps, and grounded flat baselines.
 
 ### Compiling Production Binaries
-To compile all 6 font binaries (`Display Regular/Bold`, `Display TR Regular/Bold`, `Sans Regular/Bold`) in `.ttf`, `.otf`, `.woff`, and `.woff2` formats directly from `bengutas.pen`:
+To compile all 6 font binaries (`Display Regular/Bold`, `Display TR Regular/Bold`, `Sans Regular/Bold`) in `.ttf`, `.otf`, `.woff`, and `.woff2` formats:
 
 ```bash
 # Requires FontForge (sudo apt install fontforge)
@@ -173,9 +174,9 @@ To compile all 6 font binaries (`Display Regular/Bold`, `Display TR Regular/Bold
 ```
 
 The build pipeline (`src/build.py`):
-1. Extracts all SVG outlines and advance widths directly from `bengutas.pen`.
-2. Normalizes contour directions, resolves overlaps, and procedurally expands Bold weights (`+32 UPM`) with degenerate-contour filtering so acute V-notches remain razor-sharp.
-3. Compiles OpenType `locl` tables for Turkic small-cap `i` support.
+1. Imports all SVG outlines directly from `src/glyphs/display/` and `src/glyphs/sans/` alongside advance widths and weight rules from `src/metrics.json`.
+2. Normalizes contour directions, resolves overlaps with coordinate rounding, applies petite small-cap stroke compensation (`+6 UPM`), and expands Bold weights (`+24 UPM` for Display, `+32 UPM` for Sans) with degenerate-contour filtering.
+3. Compiles OpenType `locl`, `ccmp`, and `kern` (`GPOS` + legacy `kern`) tables from `src/kerning.json`.
 4. Updates `dist/`, `docs/`, and packages `docs/bengutas-fonts.zip`.
 
 ---

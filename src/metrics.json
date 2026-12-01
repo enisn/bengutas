@@ -1,0 +1,2235 @@
+{
+  "version": "3.000",
+  "units_per_em": 1000,
+  "ascent": 800,
+  "descent": 200,
+  "win_ascent": 950,
+  "win_descent": 250,
+  "families": {
+    "display": {
+      "bold_weight_delta": 24,
+      "bold_advance_delta": 26,
+      "space_width": {
+        "regular": 255,
+        "bold": 275
+      },
+      "glyphs": [
+        {
+          "unicode": 65,
+          "glyph_name": "A",
+          "file": "U+0041_A.svg",
+          "advance": 575,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 66,
+          "glyph_name": "B",
+          "file": "U+0042_B.svg",
+          "advance": 545,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 67,
+          "glyph_name": "C",
+          "file": "U+0043_C.svg",
+          "advance": 515,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 68,
+          "glyph_name": "D",
+          "file": "U+0044_D.svg",
+          "advance": 565,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 69,
+          "glyph_name": "E",
+          "file": "U+0045_E.svg",
+          "advance": 495,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 70,
+          "glyph_name": "F",
+          "file": "U+0046_F.svg",
+          "advance": 465,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 71,
+          "glyph_name": "G",
+          "file": "U+0047_G.svg",
+          "advance": 575,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 72,
+          "glyph_name": "H",
+          "file": "U+0048_H.svg",
+          "advance": 575,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 73,
+          "glyph_name": "I",
+          "file": "U+0049_I.svg",
+          "advance": 260,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 74,
+          "glyph_name": "J",
+          "file": "U+004A_J.svg",
+          "advance": 410,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 75,
+          "glyph_name": "K",
+          "file": "U+004B_K.svg",
+          "advance": 555,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 76,
+          "glyph_name": "L",
+          "file": "U+004C_L.svg",
+          "advance": 470,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 77,
+          "glyph_name": "M",
+          "file": "U+004D_M.svg",
+          "advance": 740,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 78,
+          "glyph_name": "N",
+          "file": "U+004E_N.svg",
+          "advance": 595,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 79,
+          "glyph_name": "O",
+          "file": "U+004F_O.svg",
+          "advance": 585,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 80,
+          "glyph_name": "P",
+          "file": "U+0050_P.svg",
+          "advance": 525,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 81,
+          "glyph_name": "Q",
+          "file": "U+0051_Q.svg",
+          "advance": 605,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 82,
+          "glyph_name": "R",
+          "file": "U+0052_R.svg",
+          "advance": 565,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 83,
+          "glyph_name": "S",
+          "file": "U+0053_S.svg",
+          "advance": 495,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 84,
+          "glyph_name": "T",
+          "file": "U+0054_T.svg",
+          "advance": 545,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 85,
+          "glyph_name": "U",
+          "file": "U+0055_U.svg",
+          "advance": 585,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 86,
+          "glyph_name": "V",
+          "file": "U+0056_V.svg",
+          "advance": 575,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 87,
+          "glyph_name": "W",
+          "file": "U+0057_W.svg",
+          "advance": 825,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 88,
+          "glyph_name": "X",
+          "file": "U+0058_X.svg",
+          "advance": 565,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 89,
+          "glyph_name": "Y",
+          "file": "U+0059_Y.svg",
+          "advance": 565,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 90,
+          "glyph_name": "Z",
+          "file": "U+005A_Z.svg",
+          "advance": 515,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 199,
+          "glyph_name": "Ccedilla",
+          "file": "U+00C7_Ccedilla.svg",
+          "advance": 515,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 214,
+          "glyph_name": "Odieresis",
+          "file": "U+00D6_Odieresis.svg",
+          "advance": 585,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 220,
+          "glyph_name": "Udieresis",
+          "file": "U+00DC_Udieresis.svg",
+          "advance": 585,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 286,
+          "glyph_name": "Gbreve",
+          "file": "U+011E_Gbreve.svg",
+          "advance": 575,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 304,
+          "glyph_name": "Idotaccent",
+          "file": "U+0130_Idotaccent.svg",
+          "advance": 260,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 350,
+          "glyph_name": "Scedilla",
+          "file": "U+015E_Scedilla.svg",
+          "advance": 495,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 194,
+          "glyph_name": "Acircumflex",
+          "file": "U+00C2_Acircumflex.svg",
+          "advance": 575,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 206,
+          "glyph_name": "Icircumflex",
+          "file": "U+00CE_Icircumflex.svg",
+          "advance": 260,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 219,
+          "glyph_name": "Ucircumflex",
+          "file": "U+00DB_Ucircumflex.svg",
+          "advance": 585,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 97,
+          "glyph_name": "a",
+          "file": "U+0061_a.svg",
+          "advance": 504,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 98,
+          "glyph_name": "b",
+          "file": "U+0062_b.svg",
+          "advance": 479,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 99,
+          "glyph_name": "c",
+          "file": "U+0063_c.svg",
+          "advance": 453,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 100,
+          "glyph_name": "d",
+          "file": "U+0064_d.svg",
+          "advance": 496,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 101,
+          "glyph_name": "e",
+          "file": "U+0065_e.svg",
+          "advance": 436,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 102,
+          "glyph_name": "f",
+          "file": "U+0066_f.svg",
+          "advance": 410,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 103,
+          "glyph_name": "g",
+          "file": "U+0067_g.svg",
+          "advance": 504,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 104,
+          "glyph_name": "h",
+          "file": "U+0068_h.svg",
+          "advance": 504,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 105,
+          "glyph_name": "i",
+          "file": "U+0069_i.svg",
+          "advance": 234,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 106,
+          "glyph_name": "j",
+          "file": "U+006A_j.svg",
+          "advance": 363,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 107,
+          "glyph_name": "k",
+          "file": "U+006B_k.svg",
+          "advance": 487,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 108,
+          "glyph_name": "l",
+          "file": "U+006C_l.svg",
+          "advance": 414,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 109,
+          "glyph_name": "m",
+          "file": "U+006D_m.svg",
+          "advance": 646,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 110,
+          "glyph_name": "n",
+          "file": "U+006E_n.svg",
+          "advance": 522,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 111,
+          "glyph_name": "o",
+          "file": "U+006F_o.svg",
+          "advance": 513,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 112,
+          "glyph_name": "p",
+          "file": "U+0070_p.svg",
+          "advance": 462,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 113,
+          "glyph_name": "q",
+          "file": "U+0071_q.svg",
+          "advance": 530,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 114,
+          "glyph_name": "r",
+          "file": "U+0072_r.svg",
+          "advance": 496,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 115,
+          "glyph_name": "s",
+          "file": "U+0073_s.svg",
+          "advance": 436,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 116,
+          "glyph_name": "t",
+          "file": "U+0074_t.svg",
+          "advance": 479,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 117,
+          "glyph_name": "u",
+          "file": "U+0075_u.svg",
+          "advance": 513,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 118,
+          "glyph_name": "v",
+          "file": "U+0076_v.svg",
+          "advance": 504,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 119,
+          "glyph_name": "w",
+          "file": "U+0077_w.svg",
+          "advance": 720,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 120,
+          "glyph_name": "x",
+          "file": "U+0078_x.svg",
+          "advance": 496,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 121,
+          "glyph_name": "y",
+          "file": "U+0079_y.svg",
+          "advance": 496,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 122,
+          "glyph_name": "z",
+          "file": "U+007A_z.svg",
+          "advance": 453,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 231,
+          "glyph_name": "ccedilla",
+          "file": "U+00E7_ccedilla.svg",
+          "advance": 453,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 246,
+          "glyph_name": "odieresis",
+          "file": "U+00F6_odieresis.svg",
+          "advance": 513,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 252,
+          "glyph_name": "udieresis",
+          "file": "U+00FC_udieresis.svg",
+          "advance": 513,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 287,
+          "glyph_name": "gbreve",
+          "file": "U+011F_gbreve.svg",
+          "advance": 504,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 305,
+          "glyph_name": "dotlessi",
+          "file": "U+0131_dotlessi.svg",
+          "advance": 234,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 351,
+          "glyph_name": "scedilla",
+          "file": "U+015F_scedilla.svg",
+          "advance": 436,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 226,
+          "glyph_name": "acircumflex",
+          "file": "U+00E2_acircumflex.svg",
+          "advance": 504,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 238,
+          "glyph_name": "icircumflex",
+          "file": "U+00EE_icircumflex.svg",
+          "advance": 234,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 251,
+          "glyph_name": "ucircumflex",
+          "file": "U+00FB_ucircumflex.svg",
+          "advance": 513,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 48,
+          "glyph_name": "zero",
+          "file": "U+0030_zero.svg",
+          "advance": 520,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 49,
+          "glyph_name": "one",
+          "file": "U+0031_one.svg",
+          "advance": 365,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 50,
+          "glyph_name": "two",
+          "file": "U+0032_two.svg",
+          "advance": 505,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 51,
+          "glyph_name": "three",
+          "file": "U+0033_three.svg",
+          "advance": 505,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 52,
+          "glyph_name": "four",
+          "file": "U+0034_four.svg",
+          "advance": 530,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 53,
+          "glyph_name": "five",
+          "file": "U+0035_five.svg",
+          "advance": 505,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 54,
+          "glyph_name": "six",
+          "file": "U+0036_six.svg",
+          "advance": 525,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 55,
+          "glyph_name": "seven",
+          "file": "U+0037_seven.svg",
+          "advance": 495,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 56,
+          "glyph_name": "eight",
+          "file": "U+0038_eight.svg",
+          "advance": 525,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 57,
+          "glyph_name": "nine",
+          "file": "U+0039_nine.svg",
+          "advance": 525,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 33,
+          "glyph_name": "exclam",
+          "file": "U+0021_exclam.svg",
+          "advance": 255,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 34,
+          "glyph_name": "quotedbl",
+          "file": "U+0022_quotedbl.svg",
+          "advance": 398,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 35,
+          "glyph_name": "numbersign",
+          "file": "U+0023_numbersign.svg",
+          "advance": 630,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 36,
+          "glyph_name": "dollar",
+          "file": "U+0024_dollar.svg",
+          "advance": 505,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 37,
+          "glyph_name": "percent",
+          "file": "U+0025_percent.svg",
+          "advance": 810,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 38,
+          "glyph_name": "ampersand",
+          "file": "U+0026_ampersand.svg",
+          "advance": 722,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 39,
+          "glyph_name": "quotesingle",
+          "file": "U+0027_quotesingle.svg",
+          "advance": 224,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 40,
+          "glyph_name": "parenleft",
+          "file": "U+0028_parenleft.svg",
+          "advance": 305,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 41,
+          "glyph_name": "parenright",
+          "file": "U+0029_parenright.svg",
+          "advance": 305,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 42,
+          "glyph_name": "asterisk",
+          "file": "U+002A_asterisk.svg",
+          "advance": 537,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 43,
+          "glyph_name": "plus",
+          "file": "U+002B_plus.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 44,
+          "glyph_name": "comma",
+          "file": "U+002C_comma.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 45,
+          "glyph_name": "hyphen",
+          "file": "U+002D_hyphen.svg",
+          "advance": 362,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 46,
+          "glyph_name": "period",
+          "file": "U+002E_period.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 47,
+          "glyph_name": "slash",
+          "file": "U+002F_slash.svg",
+          "advance": 412,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 58,
+          "glyph_name": "colon",
+          "file": "U+003A_colon.svg",
+          "advance": 262,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 59,
+          "glyph_name": "semicolon",
+          "file": "U+003B_semicolon.svg",
+          "advance": 262,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 60,
+          "glyph_name": "less",
+          "file": "U+003C_less.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 61,
+          "glyph_name": "equal",
+          "file": "U+003D_equal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 62,
+          "glyph_name": "greater",
+          "file": "U+003E_greater.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 63,
+          "glyph_name": "question",
+          "file": "U+003F_question.svg",
+          "advance": 460,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 64,
+          "glyph_name": "at",
+          "file": "U+0040_at.svg",
+          "advance": 877,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 91,
+          "glyph_name": "bracketleft",
+          "file": "U+005B_bracketleft.svg",
+          "advance": 332,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 92,
+          "glyph_name": "backslash",
+          "file": "U+005C_backslash.svg",
+          "advance": 412,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 93,
+          "glyph_name": "bracketright",
+          "file": "U+005D_bracketright.svg",
+          "advance": 332,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 95,
+          "glyph_name": "underscore",
+          "file": "U+005F_underscore.svg",
+          "advance": 445,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 123,
+          "glyph_name": "braceleft",
+          "file": "U+007B_braceleft.svg",
+          "advance": 370,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 124,
+          "glyph_name": "bar",
+          "file": "U+007C_bar.svg",
+          "advance": 537,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 125,
+          "glyph_name": "braceright",
+          "file": "U+007D_braceright.svg",
+          "advance": 370,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 163,
+          "glyph_name": "sterling",
+          "file": "U+00A3_sterling.svg",
+          "advance": 510,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 176,
+          "glyph_name": "degree",
+          "file": "U+00B0_degree.svg",
+          "advance": 398,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 177,
+          "glyph_name": "plusminus",
+          "file": "U+00B1_plusminus.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 183,
+          "glyph_name": "periodcentered",
+          "file": "U+00B7_periodcentered.svg",
+          "advance": 262,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 215,
+          "glyph_name": "multiply",
+          "file": "U+00D7_multiply.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 247,
+          "glyph_name": "divide",
+          "file": "U+00F7_divide.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8211,
+          "glyph_name": "endash",
+          "file": "U+2013_endash.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8212,
+          "glyph_name": "emdash",
+          "file": "U+2014_emdash.svg",
+          "advance": 920,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8216,
+          "glyph_name": "quoteleft",
+          "file": "U+2018_quoteleft.svg",
+          "advance": 242,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8217,
+          "glyph_name": "quoteright",
+          "file": "U+2019_quoteright.svg",
+          "advance": 242,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8220,
+          "glyph_name": "quotedblleft",
+          "file": "U+201C_quotedblleft.svg",
+          "advance": 416,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8221,
+          "glyph_name": "quotedblright",
+          "file": "U+201D_quotedblright.svg",
+          "advance": 416,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8226,
+          "glyph_name": "bullet",
+          "file": "U+2022_bullet.svg",
+          "advance": 360,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8230,
+          "glyph_name": "ellipsis",
+          "file": "U+2026_ellipsis.svg",
+          "advance": 680,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8240,
+          "glyph_name": "perthousand",
+          "file": "U+2030_perthousand.svg",
+          "advance": 1148,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8364,
+          "glyph_name": "Euro",
+          "file": "U+20AC_Euro.svg",
+          "advance": 535,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8378,
+          "glyph_name": "uni20BA",
+          "file": "U+20BA_uni20BA.svg",
+          "advance": 515,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8592,
+          "glyph_name": "arrowleft",
+          "file": "U+2190_arrowleft.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8593,
+          "glyph_name": "arrowup",
+          "file": "U+2191_arrowup.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8594,
+          "glyph_name": "arrowright",
+          "file": "U+2192_arrowright.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8595,
+          "glyph_name": "arrowdown",
+          "file": "U+2193_arrowdown.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8722,
+          "glyph_name": "minus",
+          "file": "U+2212_minus.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8804,
+          "glyph_name": "lessequal",
+          "file": "U+2264_lessequal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8805,
+          "glyph_name": "greaterequal",
+          "file": "U+2265_greaterequal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8249,
+          "glyph_name": "guilsinglleft",
+          "file": "U+2039_guilsinglleft.svg",
+          "advance": 304,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8250,
+          "glyph_name": "guilsinglright",
+          "file": "U+203A_guilsinglright.svg",
+          "advance": 304,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 171,
+          "glyph_name": "guillemotleft",
+          "file": "U+00AB_guillemotleft.svg",
+          "advance": 500,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 187,
+          "glyph_name": "guillemotright",
+          "file": "U+00BB_guillemotright.svg",
+          "advance": 500,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 94,
+          "glyph_name": "asciicircum",
+          "file": "U+005E_asciicircum.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 96,
+          "glyph_name": "grave",
+          "file": "U+0060_grave.svg",
+          "advance": 300,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8242,
+          "glyph_name": "minute",
+          "file": "U+2032_minute.svg",
+          "advance": 262,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8243,
+          "glyph_name": "second",
+          "file": "U+2033_second.svg",
+          "advance": 441,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8596,
+          "glyph_name": "arrowboth",
+          "file": "U+2194_arrowboth.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8597,
+          "glyph_name": "arrowupdn",
+          "file": "U+2195_arrowupdn.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9650,
+          "glyph_name": "triagup",
+          "file": "U+25B2_triagup.svg",
+          "advance": 640,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9660,
+          "glyph_name": "triagdn",
+          "file": "U+25BC_triagdn.svg",
+          "advance": 640,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9652,
+          "glyph_name": "uni25B4",
+          "file": "U+25B4_uni25B4.svg",
+          "advance": 430,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9662,
+          "glyph_name": "uni25BE",
+          "file": "U+25BE_uni25BE.svg",
+          "advance": 430,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9664,
+          "glyph_name": "uni25C0",
+          "file": "U+25C0_uni25C0.svg",
+          "advance": 568,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9654,
+          "glyph_name": "uni25B6",
+          "file": "U+25B6_uni25B6.svg",
+          "advance": 568,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 126,
+          "glyph_name": "asciitilde",
+          "file": "U+007E_asciitilde.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8776,
+          "glyph_name": "approxequal",
+          "file": "U+2248_approxequal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 169,
+          "glyph_name": "copyright",
+          "file": "U+00A9_copyright.svg",
+          "advance": 800,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9679,
+          "glyph_name": "H18533",
+          "file": "U+25CF_H18533.svg",
+          "advance": 700,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9675,
+          "glyph_name": "circle",
+          "file": "U+25CB_circle.svg",
+          "advance": 700,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9733,
+          "glyph_name": "uni2605",
+          "file": "U+2605_uni2605.svg",
+          "advance": 720,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 10003,
+          "glyph_name": "uni2713",
+          "file": "U+2713_uni2713.svg",
+          "advance": 780,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 10007,
+          "glyph_name": "uni2717",
+          "file": "U+2717_uni2717.svg",
+          "advance": 740,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": null,
+          "glyph_name": "i.loclTRK",
+          "file": "i.loclTRK.svg",
+          "advance": 234,
+          "small_cap_weight_delta": 6
+        }
+      ]
+    },
+    "sans": {
+      "bold_weight_delta": 32,
+      "bold_advance_delta": 30,
+      "space_width": {
+        "regular": 280,
+        "bold": 300
+      },
+      "glyphs": [
+        {
+          "unicode": 65,
+          "glyph_name": "A",
+          "file": "U+0041_A.svg",
+          "advance": 633,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 66,
+          "glyph_name": "B",
+          "file": "U+0042_B.svg",
+          "advance": 634,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 67,
+          "glyph_name": "C",
+          "file": "U+0043_C.svg",
+          "advance": 616,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 68,
+          "glyph_name": "D",
+          "file": "U+0044_D.svg",
+          "advance": 712,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 69,
+          "glyph_name": "E",
+          "file": "U+0045_E.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 70,
+          "glyph_name": "F",
+          "file": "U+0046_F.svg",
+          "advance": 519,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 71,
+          "glyph_name": "G",
+          "file": "U+0047_G.svg",
+          "advance": 710,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 72,
+          "glyph_name": "H",
+          "file": "U+0048_H.svg",
+          "advance": 713,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 73,
+          "glyph_name": "I",
+          "file": "U+0049_I.svg",
+          "advance": 379,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 74,
+          "glyph_name": "J",
+          "file": "U+004A_J.svg",
+          "advance": 266,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 75,
+          "glyph_name": "K",
+          "file": "U+004B_K.svg",
+          "advance": 614,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 76,
+          "glyph_name": "L",
+          "file": "U+004C_L.svg",
+          "advance": 493,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 77,
+          "glyph_name": "M",
+          "file": "U+004D_M.svg",
+          "advance": 884,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 78,
+          "glyph_name": "N",
+          "file": "U+004E_N.svg",
+          "advance": 741,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 79,
+          "glyph_name": "O",
+          "file": "U+004F_O.svg",
+          "advance": 761,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 80,
+          "glyph_name": "P",
+          "file": "U+0050_P.svg",
+          "advance": 590,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 81,
+          "glyph_name": "Q",
+          "file": "U+0051_Q.svg",
+          "advance": 761,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 82,
+          "glyph_name": "R",
+          "file": "U+0052_R.svg",
+          "advance": 641,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 83,
+          "glyph_name": "S",
+          "file": "U+0053_S.svg",
+          "advance": 535,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 84,
+          "glyph_name": "T",
+          "file": "U+0054_T.svg",
+          "advance": 542,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 85,
+          "glyph_name": "U",
+          "file": "U+0055_U.svg",
+          "advance": 713,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 86,
+          "glyph_name": "V",
+          "file": "U+0056_V.svg",
+          "advance": 595,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 87,
+          "glyph_name": "W",
+          "file": "U+0057_W.svg",
+          "advance": 907,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 88,
+          "glyph_name": "X",
+          "file": "U+0058_X.svg",
+          "advance": 578,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 89,
+          "glyph_name": "Y",
+          "file": "U+0059_Y.svg",
+          "advance": 562,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 90,
+          "glyph_name": "Z",
+          "file": "U+005A_Z.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 199,
+          "glyph_name": "Ccedilla",
+          "file": "U+00C7_Ccedilla.svg",
+          "advance": 616,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 214,
+          "glyph_name": "Odieresis",
+          "file": "U+00D6_Odieresis.svg",
+          "advance": 761,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 220,
+          "glyph_name": "Udieresis",
+          "file": "U+00DC_Udieresis.svg",
+          "advance": 713,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 286,
+          "glyph_name": "Gbreve",
+          "file": "U+011E_Gbreve.svg",
+          "advance": 710,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 304,
+          "glyph_name": "Idotaccent",
+          "file": "U+0130_Idotaccent.svg",
+          "advance": 379,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 350,
+          "glyph_name": "Scedilla",
+          "file": "U+015E_Scedilla.svg",
+          "advance": 535,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 194,
+          "glyph_name": "Acircumflex",
+          "file": "U+00C2_Acircumflex.svg",
+          "advance": 633,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 206,
+          "glyph_name": "Icircumflex",
+          "file": "U+00CE_Icircumflex.svg",
+          "advance": 379,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 219,
+          "glyph_name": "Ucircumflex",
+          "file": "U+00DB_Ucircumflex.svg",
+          "advance": 713,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 97,
+          "glyph_name": "a",
+          "file": "U+0061_a.svg",
+          "advance": 547,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 98,
+          "glyph_name": "b",
+          "file": "U+0062_b.svg",
+          "advance": 600,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 99,
+          "glyph_name": "c",
+          "file": "U+0063_c.svg",
+          "advance": 468,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 100,
+          "glyph_name": "d",
+          "file": "U+0064_d.svg",
+          "advance": 600,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 101,
+          "glyph_name": "e",
+          "file": "U+0065_e.svg",
+          "advance": 550,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 102,
+          "glyph_name": "f",
+          "file": "U+0066_f.svg",
+          "advance": 398,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 103,
+          "glyph_name": "g",
+          "file": "U+0067_g.svg",
+          "advance": 600,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 104,
+          "glyph_name": "h",
+          "file": "U+0068_h.svg",
+          "advance": 603,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 105,
+          "glyph_name": "i",
+          "file": "U+0069_i.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 106,
+          "glyph_name": "j",
+          "file": "U+006A_j.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 107,
+          "glyph_name": "k",
+          "file": "U+006B_k.svg",
+          "advance": 522,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 108,
+          "glyph_name": "l",
+          "file": "U+006C_l.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 109,
+          "glyph_name": "m",
+          "file": "U+006D_m.svg",
+          "advance": 912,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 110,
+          "glyph_name": "n",
+          "file": "U+006E_n.svg",
+          "advance": 603,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 111,
+          "glyph_name": "o",
+          "file": "U+006F_o.svg",
+          "advance": 590,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 112,
+          "glyph_name": "p",
+          "file": "U+0070_p.svg",
+          "advance": 600,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 113,
+          "glyph_name": "q",
+          "file": "U+0071_q.svg",
+          "advance": 600,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 114,
+          "glyph_name": "r",
+          "file": "U+0072_r.svg",
+          "advance": 408,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 115,
+          "glyph_name": "s",
+          "file": "U+0073_s.svg",
+          "advance": 467,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 116,
+          "glyph_name": "t",
+          "file": "U+0074_t.svg",
+          "advance": 352,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 117,
+          "glyph_name": "u",
+          "file": "U+0075_u.svg",
+          "advance": 603,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 118,
+          "glyph_name": "v",
+          "file": "U+0076_v.svg",
+          "advance": 506,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 119,
+          "glyph_name": "w",
+          "file": "U+0077_w.svg",
+          "advance": 766,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 120,
+          "glyph_name": "x",
+          "file": "U+0078_x.svg",
+          "advance": 516,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 121,
+          "glyph_name": "y",
+          "file": "U+0079_y.svg",
+          "advance": 508,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 122,
+          "glyph_name": "z",
+          "file": "U+007A_z.svg",
+          "advance": 458,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 231,
+          "glyph_name": "ccedilla",
+          "file": "U+00E7_ccedilla.svg",
+          "advance": 468,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 246,
+          "glyph_name": "odieresis",
+          "file": "U+00F6_odieresis.svg",
+          "advance": 590,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 252,
+          "glyph_name": "udieresis",
+          "file": "U+00FC_udieresis.svg",
+          "advance": 603,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 287,
+          "glyph_name": "gbreve",
+          "file": "U+011F_gbreve.svg",
+          "advance": 600,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 305,
+          "glyph_name": "dotlessi",
+          "file": "U+0131_dotlessi.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 351,
+          "glyph_name": "scedilla",
+          "file": "U+015F_scedilla.svg",
+          "advance": 467,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 226,
+          "glyph_name": "acircumflex",
+          "file": "U+00E2_acircumflex.svg",
+          "advance": 547,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 238,
+          "glyph_name": "icircumflex",
+          "file": "U+00EE_icircumflex.svg",
+          "advance": 252,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 251,
+          "glyph_name": "ucircumflex",
+          "file": "U+00FB_ucircumflex.svg",
+          "advance": 603,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 48,
+          "glyph_name": "zero",
+          "file": "U+0030_zero.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 49,
+          "glyph_name": "one",
+          "file": "U+0031_one.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 50,
+          "glyph_name": "two",
+          "file": "U+0032_two.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 51,
+          "glyph_name": "three",
+          "file": "U+0033_three.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 52,
+          "glyph_name": "four",
+          "file": "U+0034_four.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 53,
+          "glyph_name": "five",
+          "file": "U+0035_five.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 54,
+          "glyph_name": "six",
+          "file": "U+0036_six.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 55,
+          "glyph_name": "seven",
+          "file": "U+0037_seven.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 56,
+          "glyph_name": "eight",
+          "file": "U+0038_eight.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 57,
+          "glyph_name": "nine",
+          "file": "U+0039_nine.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 33,
+          "glyph_name": "exclam",
+          "file": "U+0021_exclam.svg",
+          "advance": 262,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 34,
+          "glyph_name": "quotedbl",
+          "file": "U+0022_quotedbl.svg",
+          "advance": 398,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 35,
+          "glyph_name": "numbersign",
+          "file": "U+0023_numbersign.svg",
+          "advance": 630,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 36,
+          "glyph_name": "dollar",
+          "file": "U+0024_dollar.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 37,
+          "glyph_name": "percent",
+          "file": "U+0025_percent.svg",
+          "advance": 810,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 38,
+          "glyph_name": "ampersand",
+          "file": "U+0026_ampersand.svg",
+          "advance": 722,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 39,
+          "glyph_name": "quotesingle",
+          "file": "U+0027_quotesingle.svg",
+          "advance": 219,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 40,
+          "glyph_name": "parenleft",
+          "file": "U+0028_parenleft.svg",
+          "advance": 292,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 41,
+          "glyph_name": "parenright",
+          "file": "U+0029_parenright.svg",
+          "advance": 292,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 42,
+          "glyph_name": "asterisk",
+          "file": "U+002A_asterisk.svg",
+          "advance": 537,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 43,
+          "glyph_name": "plus",
+          "file": "U+002B_plus.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 44,
+          "glyph_name": "comma",
+          "file": "U+002C_comma.svg",
+          "advance": 261,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 45,
+          "glyph_name": "hyphen",
+          "file": "U+002D_hyphen.svg",
+          "advance": 314,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 46,
+          "glyph_name": "period",
+          "file": "U+002E_period.svg",
+          "advance": 261,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 47,
+          "glyph_name": "slash",
+          "file": "U+002F_slash.svg",
+          "advance": 363,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 58,
+          "glyph_name": "colon",
+          "file": "U+003A_colon.svg",
+          "advance": 261,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 59,
+          "glyph_name": "semicolon",
+          "file": "U+003B_semicolon.svg",
+          "advance": 261,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 60,
+          "glyph_name": "less",
+          "file": "U+003C_less.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 61,
+          "glyph_name": "equal",
+          "file": "U+003D_equal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 62,
+          "glyph_name": "greater",
+          "file": "U+003E_greater.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 63,
+          "glyph_name": "question",
+          "file": "U+003F_question.svg",
+          "advance": 423,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 64,
+          "glyph_name": "at",
+          "file": "U+0040_at.svg",
+          "advance": 877,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 91,
+          "glyph_name": "bracketleft",
+          "file": "U+005B_bracketleft.svg",
+          "advance": 321,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 92,
+          "glyph_name": "backslash",
+          "file": "U+005C_backslash.svg",
+          "advance": 364,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 93,
+          "glyph_name": "bracketright",
+          "file": "U+005D_bracketright.svg",
+          "advance": 321,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 95,
+          "glyph_name": "underscore",
+          "file": "U+005F_underscore.svg",
+          "advance": 445,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 123,
+          "glyph_name": "braceleft",
+          "file": "U+007B_braceleft.svg",
+          "advance": 370,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 124,
+          "glyph_name": "bar",
+          "file": "U+007C_bar.svg",
+          "advance": 537,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 125,
+          "glyph_name": "braceright",
+          "file": "U+007D_braceright.svg",
+          "advance": 370,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 163,
+          "glyph_name": "sterling",
+          "file": "U+00A3_sterling.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 176,
+          "glyph_name": "degree",
+          "file": "U+00B0_degree.svg",
+          "advance": 417,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 177,
+          "glyph_name": "plusminus",
+          "file": "U+00B1_plusminus.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 183,
+          "glyph_name": "periodcentered",
+          "file": "U+00B7_periodcentered.svg",
+          "advance": 261,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 215,
+          "glyph_name": "multiply",
+          "file": "U+00D7_multiply.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 247,
+          "glyph_name": "divide",
+          "file": "U+00F7_divide.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8211,
+          "glyph_name": "endash",
+          "file": "U+2013_endash.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8212,
+          "glyph_name": "emdash",
+          "file": "U+2014_emdash.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8216,
+          "glyph_name": "quoteleft",
+          "file": "U+2018_quoteleft.svg",
+          "advance": 171,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8217,
+          "glyph_name": "quoteright",
+          "file": "U+2019_quoteright.svg",
+          "advance": 171,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8220,
+          "glyph_name": "quotedblleft",
+          "file": "U+201C_quotedblleft.svg",
+          "advance": 350,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8221,
+          "glyph_name": "quotedblright",
+          "file": "U+201D_quotedblright.svg",
+          "advance": 350,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8226,
+          "glyph_name": "bullet",
+          "file": "U+2022_bullet.svg",
+          "advance": 367,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8230,
+          "glyph_name": "ellipsis",
+          "file": "U+2026_ellipsis.svg",
+          "advance": 771,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8240,
+          "glyph_name": "perthousand",
+          "file": "U+2030_perthousand.svg",
+          "advance": 1148,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8364,
+          "glyph_name": "Euro",
+          "file": "U+20AC_Euro.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8378,
+          "glyph_name": "uni20BA",
+          "file": "U+20BA_uni20BA.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8592,
+          "glyph_name": "arrowleft",
+          "file": "U+2190_arrowleft.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8593,
+          "glyph_name": "arrowup",
+          "file": "U+2191_arrowup.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8594,
+          "glyph_name": "arrowright",
+          "file": "U+2192_arrowright.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8595,
+          "glyph_name": "arrowdown",
+          "file": "U+2193_arrowdown.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8722,
+          "glyph_name": "minus",
+          "file": "U+2212_minus.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8804,
+          "glyph_name": "lessequal",
+          "file": "U+2264_lessequal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8805,
+          "glyph_name": "greaterequal",
+          "file": "U+2265_greaterequal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8249,
+          "glyph_name": "guilsinglleft",
+          "file": "U+2039_guilsinglleft.svg",
+          "advance": 304,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8250,
+          "glyph_name": "guilsinglright",
+          "file": "U+203A_guilsinglright.svg",
+          "advance": 304,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 171,
+          "glyph_name": "guillemotleft",
+          "file": "U+00AB_guillemotleft.svg",
+          "advance": 500,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 187,
+          "glyph_name": "guillemotright",
+          "file": "U+00BB_guillemotright.svg",
+          "advance": 500,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 94,
+          "glyph_name": "asciicircum",
+          "file": "U+005E_asciicircum.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 96,
+          "glyph_name": "grave",
+          "file": "U+0060_grave.svg",
+          "advance": 300,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8242,
+          "glyph_name": "minute",
+          "file": "U+2032_minute.svg",
+          "advance": 262,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8243,
+          "glyph_name": "second",
+          "file": "U+2033_second.svg",
+          "advance": 441,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8596,
+          "glyph_name": "arrowboth",
+          "file": "U+2194_arrowboth.svg",
+          "advance": 975,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8597,
+          "glyph_name": "arrowupdn",
+          "file": "U+2195_arrowupdn.svg",
+          "advance": 488,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9650,
+          "glyph_name": "triagup",
+          "file": "U+25B2_triagup.svg",
+          "advance": 640,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9660,
+          "glyph_name": "triagdn",
+          "file": "U+25BC_triagdn.svg",
+          "advance": 640,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9652,
+          "glyph_name": "uni25B4",
+          "file": "U+25B4_uni25B4.svg",
+          "advance": 430,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9662,
+          "glyph_name": "uni25BE",
+          "file": "U+25BE_uni25BE.svg",
+          "advance": 430,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9664,
+          "glyph_name": "uni25C0",
+          "file": "U+25C0_uni25C0.svg",
+          "advance": 568,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9654,
+          "glyph_name": "uni25B6",
+          "file": "U+25B6_uni25B6.svg",
+          "advance": 568,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 126,
+          "glyph_name": "asciitilde",
+          "file": "U+007E_asciitilde.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8776,
+          "glyph_name": "approxequal",
+          "file": "U+2248_approxequal.svg",
+          "advance": 558,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 169,
+          "glyph_name": "copyright",
+          "file": "U+00A9_copyright.svg",
+          "advance": 800,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9679,
+          "glyph_name": "H18533",
+          "file": "U+25CF_H18533.svg",
+          "advance": 700,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9675,
+          "glyph_name": "circle",
+          "file": "U+25CB_circle.svg",
+          "advance": 700,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 9733,
+          "glyph_name": "uni2605",
+          "file": "U+2605_uni2605.svg",
+          "advance": 720,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 10003,
+          "glyph_name": "uni2713",
+          "file": "U+2713_uni2713.svg",
+          "advance": 780,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 10007,
+          "glyph_name": "uni2717",
+          "file": "U+2717_uni2717.svg",
+          "advance": 740,
+          "small_cap_weight_delta": 0
+        }
+      ]
+    }
+  }
+}

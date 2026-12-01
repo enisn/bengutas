@@ -1,6 +1,18 @@
 # Changelog
 
-Font versions follow the OpenType `head.fontRevision` convention: `2.000` is released as tag `v2.0.0`.
+Font versions follow the OpenType `head.fontRevision` convention: `3.000` is released as tag `v3.0.0`.
+
+## 3.000 (v3.0.0) — 2026-12-01
+
+Major V3 archaic stone redesign of **Bengutas Display** (*"Bengü Stela"*), OpenType kerning across both families, and migration from `bengutas.pen` to an editable Multi-SVG + JSON pipeline.
+
+- **~1.45:1 Iron-Chisel Trench Contrast & Tall Stele Stance (`Bengutas Display`):** Moved away from both V2's near-monoline (`1.04:1`) notches and overly polished `2.15:1` Roman brush contrast into authentic Orkhon chisel-trench proportions (~100–102 UPM walls vs. ~68–72 UPM arches/bars) with narrower, prouder vertical stele geometry.
+- **Taut Bowed-Stone Facets & Chisel Stops (`O, Q, C, G, U, S, 0–9`):** Replaced single-segment quadratic `Q` ovals (which gave `O` a blunt `146.6°` Gothic almond point) with 8 taut bowed cubic (`C`) stone facets meeting at crisp sculpted chisel-stop shoulders—neither smooth Roman ovals nor flat CAD polygons.
+- **Protruding Orkhon Spear-Stems & `4°` Rising Arms (`B, D, E, F, H, K, L, N, P, R`):** Added `+28–32 UPM` chiseled spear-crowns where stems meet branches/bowls, disciplined `4°–5°` rising Orkhon arms on `E, F, L, H` instead of sterile `0°` horizontals, yurt-peak crossbar on `A`, and unified stem-to-bowl transitions on `B, D, P, R`.
+- **Monumental Diagonal Rhythm (`M, N, V, W, X, Y`) & Upgraded Symbols (`! ? ( ) $ € ₺ £`):** Applied consistent heavy-downstroke / firm-upstroke stone weight across all diagonals, numerals `0–9`, and signature punctuation/currency glyphs.
+- **Optical Petite Small-Caps (`a–z`, Turkish `locl`) & Clean Bold Expansion:** Regenerated all 26 petite small-caps (`86%` width, `80.5%` height), 9 Turkish lowercase glyphs, and `i.loclTRK` from V3 masters with `+6 UPM` optical stroke compensation, calibrated Bold expansion (`+24 UPM` weight, `+26 UPM` advance), and a `g.round()` pre-overlap guard eliminating FontForge `gbreve` Bold overlap warnings.
+- **OpenType Kerning (`GPOS` + Legacy `kern`) for Display & Sans:** Added **766 kerning pairs** to `Bengutas Display` (**748** encoded pairs in `Bengutas Display TR`) and **221 kerning pairs** to `Bengutas Sans`.
+- **Multi-SVG + JSON Source Architecture:** Replaced monolithic `bengutas.pen` with individual per-glyph `1000×1000` SVGs under `src/glyphs/display/` (158 files) and `src/glyphs/sans/` (157 files), driven by `src/metrics.json`, `src/kerning.json`, and `src/build.py`. Updated `docs/banner.png`, `README.md`, `build.sh`, and `docs/index.html`.
 
 ## 2.000 (v2.0.0) — 2026-11-05
 

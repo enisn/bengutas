@@ -2,7 +2,7 @@
 set -e
 
 PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-echo "🚀 Building Bengutas fonts directly from bengutas.pen..."
+echo "🚀 Building Bengutas fonts from src/glyphs/ (Multi-SVG)..."
 
 fontforge -lang=py -script "$PROJECT_DIR/src/build.py"
 
