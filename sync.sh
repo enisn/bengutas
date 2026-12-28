@@ -1,14 +1,17 @@
 #!/usr/bin/env bash
-# Copies built fonts from dist/ into the sibling projects that consume them.
-# Run after build.sh whenever the fonts change.
+# Explicitly copy built fonts into the two consuming projects.
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "$0")" && pwd)"
-PARENT="$(dirname "$ROOT")"
+cd "$(dirname "${BASH_SOURCE[0]}")"
+unity="../SteppeKings/Assets/UI/Fonts"
+web="../SteppeKingsWeb/public/fonts"
+for target in "$unity" "$web"; do
+  if [[ ! -d "$target" || ! -w "$target" ]]; then
+    echo "Missing or unwritable font directory: $target" >&2
+    exit 1
+  fi
+done
 
-cp -f "$ROOT"/dist/ttf/*.ttf    "$PARENT/SteppeKings/Assets/UI/Fonts/"
-cp -f "$ROOT"/dist/web/*.woff*  "$PARENT/SteppeKingsWeb/public/fonts/"
-
-echo "Synced:"
-echo "  dist/ttf/*.ttf   -> SteppeKings/Assets/UI/Fonts/"
-echo "  dist/web/*.woff* -> SteppeKingsWeb/public/fonts/"
+cp dist/ttf/Bengutas{Display,DisplayTR,Sans}-{Regular,Bold}.ttf "$unity/"
+cp dist/web/Bengutas{Display,DisplayTR,Sans}-{Regular,Bold}.{woff,woff2} "$web/"
+echo "Synced fonts to $unity and $web"
