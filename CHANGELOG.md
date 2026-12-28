@@ -2,7 +2,7 @@
 
 Font versions follow the OpenType `head.fontRevision` convention: `3.000` is released as tag `v3.0.0`.
 
-## Unreleased
+## 3.100 (v3.1.0) — 2026-12-28
 
 - Joined the cedillas on Display Ç, Ş, ç and ş and cleaned up the dollar sign. Separated the circumflex from Sans î in Bold.
 - Added Ŋ, ŋ and ⁚ (U+205A) to both families and brought the specimen to 160 visible characters. Its language control switches Turkish shaping without replacing custom text.

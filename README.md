@@ -8,7 +8,7 @@
   <a href="https://opensource.org/licenses/OFL-1.1"><img src="https://img.shields.io/badge/License-OFL_1.1-amber.svg" alt="License: OFL-1.1"></a>
   <a href="https://enisn.github.io/bengutas/"><img src="https://img.shields.io/badge/Live_Specimen-GitHub_Pages-brightgreen.svg" alt="Online Specimen"></a>
   <a href="#installation-and-web-integration"><img src="https://img.shields.io/badge/Formats-TTF_|_OTF_|_WOFF_|_WOFF2-blue.svg" alt="Formats"></a>
-  <a href="#dual-family-typeface-architecture"><img src="https://img.shields.io/badge/Version-v3.0.0_(Bengü_Stela_Edition)-orange.svg" alt="Version v3.0.0"></a>
+  <a href="#dual-family-typeface-architecture"><img src="https://img.shields.io/badge/Version-v3.1.0_(Bengü_Stela_Edition)-orange.svg" alt="Version v3.1.0"></a>
 </p>
 
 **Bengü Taş** (*Bengutas*) is a pair of open-source Latin typefaces inspired by the eighth-century inscriptions of Kül Tigin, Bilge Khagan and Tonyukuk. V3, *Bengü Stela*, combines tall capitals, curved strokes, projecting stems and angled terminals. Both families include Turkish letters, Ŋ and ŋ for transliteration, and the two-dot word divider ⁚ (U+205A).

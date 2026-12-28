@@ -148,7 +148,7 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
         font.familyname = family_name
         font.fullname = f"{family_name} {weight_name}"
         font.weight = weight_name
-        font.version = metrics.get("version", "3.000")
+        font.version = metrics["version"]
         font.copyright = (
             "Copyright (c) 2026 Bengü Taş Type Project. Licensed under the SIL Open Font License, "
             "Version 1.1 (Reserved Font Names: 'Bengü Taş', 'Bengutas')."
