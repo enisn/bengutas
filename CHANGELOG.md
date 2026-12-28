@@ -2,6 +2,14 @@
 
 Font versions follow the OpenType `head.fontRevision` convention: `3.000` is released as tag `v3.0.0`.
 
+## Unreleased
+
+- Joined the cedillas on Display Ç, Ş, ç and ş and cleaned up the dollar sign. Separated the circumflex from Sans î in Bold.
+- Added Ŋ, ŋ and ⁚ (U+205A) to both families and brought the specimen to 160 visible characters. Its language control switches Turkish shaping without replacing custom text.
+- Restored the configured advance widths after weight expansion, corrected contour intersections and adjusted spacing for Sans TT, rt, ry, J and other tight pairs.
+- Kept the Turkish alternate in GPOS, restricted legacy kerning to encoded glyphs and preserved the full Bengü Taş name in Unicode metadata.
+- Made local installation and sibling project updates opt-in. Added checks for metrics, kerning, Turkish shaping, outlines, specimen coverage and the download archive.
+
 ## 3.000 (v3.0.0) — 2026-12-01
 
 Major V3 archaic stone redesign of **Bengutas Display** (*"Bengü Stela"*), OpenType kerning across both families, and migration from `bengutas.pen` to an editable Multi-SVG + JSON pipeline.

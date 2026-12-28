@@ -75,22 +75,27 @@ def load_source_config():
 
 
 def import_svg_glyph(font, unicode_val, glyph_name, svg_path, adv, is_bold,
-                     bold_weight_delta, bold_advance_delta, sc_weight_delta):
+                     bold_weight_delta, bold_advance_delta, sc_weight_delta, x_offset):
     g = font.createChar(unicode_val if unicode_val is not None else -1, glyph_name)
     g.importOutlines(svg_path)
-    g.width = adv + (bold_advance_delta if is_bold else 0)
+    g.width = adv
     g.removeOverlap()
     g.correctDirection()
 
-    if not is_bold:
-        if sc_weight_delta > 0:
-            g.changeWeight(sc_weight_delta, "auto", 0, 0, "auto")
-            g.round()
-            g.removeOverlap()
-            g.correctDirection()
-    else:
-        delta = bold_weight_delta + (4 if sc_weight_delta > 0 else 0)
-        g.changeWeight(delta, "auto", 0, 0, "auto")
+    delta = sc_weight_delta
+    if is_bold:
+        delta = bold_weight_delta + (4 if sc_weight_delta else 0)
+    if delta:
+        # Grow strokes in place. FontForge's automatic counter adjustment can
+        # widen both the outline and the advance by a glyph-dependent amount.
+        # Use uniform expansion ("CJK") to avoid snapping angled terminals
+        # back to Latin alignment zones, which leaves tiny loops at the tips.
+        g.changeWeight(delta, "CJK", 0, 0, "squish", 1)
+        # Anchor flat bottoms at y=0 and keep the ascent fixed across weights.
+        scale_y = font.ascent / (font.ascent + delta)
+        g.transform((1, 0, 0, scale_y, 0, delta * scale_y / 2))
+        # Merge sub-unit segments before rounding to avoid doubling back at joins.
+        g.simplify(0.5, ("mergelines",))
         g.round()
         g.removeOverlap()
         clean_layer = fontforge.layer()
@@ -100,6 +105,13 @@ def import_svg_glyph(font, unicode_val, glyph_name, svg_path, adv, is_bold,
                 clean_layer += c
         g.foreground = clean_layer
         g.correctDirection()
+
+    extra = bold_advance_delta if is_bold else 0
+    shift = x_offset + extra // 2
+    if shift:
+        g.transform((1, 0, 0, 1, shift, 0))
+    # Set the source advance last, after all transformations.
+    g.width = adv + extra
     return g
 
 
@@ -111,8 +123,7 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
     """
     fam_cfg = metrics["families"].get(family_key)
     if not fam_cfg:
-        print(f"Warning: No metrics entry found for {family_key}!")
-        return
+        raise ValueError(f"No metrics entry found for {family_key}")
 
     family_glyphs_dir = os.path.join(GLYPHS_DIR, family_key)
     glyph_entries = fam_cfg["glyphs"]
@@ -128,6 +139,8 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
         ps_prefix += "TR"
 
     locl_entry = next((e for e in glyph_entries if e["glyph_name"] == "i.loclTRK"), None)
+    if turkish_default and not locl_entry:
+        raise ValueError("Display TR requires the dotted i.loclTRK master")
 
     for weight_name, is_bold in [("Regular", False), ("Bold", True)]:
         font = fontforge.font()
@@ -182,26 +195,19 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
                 if is_display and gname == "i.loclTRK" and turkish_default:
                     continue
 
-                if is_display and u == 0x69 and turkish_default and locl_entry:
-                    svg_file = locl_entry["file"]
-                    adv = int(locl_entry["advance"])
-                    sc_delta = int(locl_entry.get("small_cap_weight_delta", 0))
-                else:
-                    svg_file = entry["file"]
-                    adv = int(entry["advance"])
-                    sc_delta = int(entry.get("small_cap_weight_delta", 0))
-
-                svg_path = os.path.join(family_glyphs_dir, svg_file)
+                source = locl_entry if is_display and u == 0x69 and turkish_default else entry
+                svg_path = os.path.join(family_glyphs_dir, source["file"])
                 import_svg_glyph(
                     font=font,
                     unicode_val=u,
                     glyph_name=gname,
                     svg_path=svg_path,
-                    adv=adv,
+                    adv=int(source["advance"]),
                     is_bold=is_bold,
                     bold_weight_delta=bold_weight_delta,
                     bold_advance_delta=bold_advance_delta,
-                    sc_weight_delta=sc_delta,
+                    sc_weight_delta=int(source.get("small_cap_weight_delta", 0)),
+                    x_offset=int(source.get("x_offset", 0)),
                 )
                 present_glyphs.add(gname)
 
@@ -243,17 +249,16 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
             woff_p = os.path.join(DIST_DIR, "web", f"{font.fontname}.woff")
             woff2_p = os.path.join(DIST_DIR, "web", f"{font.fontname}.woff2")
 
-            font.generate(ttf_p, flags=("opentype", "old-kern"))
-            font.generate(otf_p, flags=("opentype",))
-            font.generate(woff_p, flags=("opentype",))
-            try:
-                font.generate(woff2_p, flags=("opentype",))
-            except Exception as exc:
-                print(f"Warning: woff2 generation failed for {font.fontname}: {exc}")
+            # Mac Roman drops the ş from the copyright. Keep the Unicode names.
+            flags = ("opentype", "no-mac-names")
+            # Keep unencoded alternates in GPOS only, out of the legacy Windows table.
+            font.generate(ttf_p, flags=flags + ("old-kern", "winkern"))
+            font.generate(otf_p, flags=flags)
+            font.generate(woff_p, flags=flags)
+            font.generate(woff2_p, flags=flags)
 
             # Copy to docs for web specimen
-            if os.path.exists(woff2_p):
-                shutil.copy(woff2_p, os.path.join(DOCS_DIR, f"{font.fontname}.woff2"))
+            shutil.copy(woff2_p, os.path.join(DOCS_DIR, f"{font.fontname}.woff2"))
             shutil.copy(ttf_p, os.path.join(DOCS_DIR, f"{font.fontname}.ttf"))
 
             print(f"✓ Built {font.fontname} v{font.version} ({len(present_glyphs)} glyphs from src/glyphs/{family_key})")

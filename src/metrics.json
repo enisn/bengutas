@@ -249,14 +249,22 @@
           "unicode": 206,
           "glyph_name": "Icircumflex",
           "file": "U+00CE_Icircumflex.svg",
-          "advance": 260,
-          "small_cap_weight_delta": 0
+          "advance": 284,
+          "small_cap_weight_delta": 0,
+          "x_offset": 12
         },
         {
           "unicode": 219,
           "glyph_name": "Ucircumflex",
           "file": "U+00DB_Ucircumflex.svg",
           "advance": 585,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 330,
+          "glyph_name": "Eng",
+          "file": "U+014A_Eng.svg",
+          "advance": 595,
           "small_cap_weight_delta": 0
         },
         {
@@ -494,14 +502,22 @@
           "unicode": 238,
           "glyph_name": "icircumflex",
           "file": "U+00EE_icircumflex.svg",
-          "advance": 234,
-          "small_cap_weight_delta": 6
+          "advance": 258,
+          "small_cap_weight_delta": 6,
+          "x_offset": 12
         },
         {
           "unicode": 251,
           "glyph_name": "ucircumflex",
           "file": "U+00FB_ucircumflex.svg",
           "advance": 513,
+          "small_cap_weight_delta": 6
+        },
+        {
+          "unicode": 331,
+          "glyph_name": "eng",
+          "file": "U+014B_eng.svg",
+          "advance": 522,
           "small_cap_weight_delta": 6
         },
         {
@@ -883,6 +899,13 @@
           "small_cap_weight_delta": 0
         },
         {
+          "unicode": 8282,
+          "glyph_name": "uni205A",
+          "file": "U+205A_uni205A.svg",
+          "advance": 320,
+          "small_cap_weight_delta": 0
+        },
+        {
           "unicode": 8364,
           "glyph_name": "Euro",
           "file": "U+20AC_Euro.svg",
@@ -1134,8 +1157,9 @@
           "unicode": 65,
           "glyph_name": "A",
           "file": "U+0041_A.svg",
-          "advance": 633,
-          "small_cap_weight_delta": 0
+          "advance": 660,
+          "small_cap_weight_delta": 0,
+          "x_offset": 17
         },
         {
           "unicode": 66,
@@ -1204,14 +1228,14 @@
           "unicode": 75,
           "glyph_name": "K",
           "file": "U+004B_K.svg",
-          "advance": 614,
+          "advance": 620,
           "small_cap_weight_delta": 0
         },
         {
           "unicode": 76,
           "glyph_name": "L",
           "file": "U+004C_L.svg",
-          "advance": 493,
+          "advance": 507,
           "small_cap_weight_delta": 0
         },
         {
@@ -1267,8 +1291,9 @@
           "unicode": 84,
           "glyph_name": "T",
           "file": "U+0054_T.svg",
-          "advance": 542,
-          "small_cap_weight_delta": 0
+          "advance": 586,
+          "small_cap_weight_delta": 0,
+          "x_offset": 20
         },
         {
           "unicode": 85,
@@ -1281,29 +1306,32 @@
           "unicode": 86,
           "glyph_name": "V",
           "file": "U+0056_V.svg",
-          "advance": 595,
-          "small_cap_weight_delta": 0
+          "advance": 624,
+          "small_cap_weight_delta": 0,
+          "x_offset": 15
         },
         {
           "unicode": 87,
           "glyph_name": "W",
           "file": "U+0057_W.svg",
-          "advance": 907,
+          "advance": 912,
           "small_cap_weight_delta": 0
         },
         {
           "unicode": 88,
           "glyph_name": "X",
           "file": "U+0058_X.svg",
-          "advance": 578,
-          "small_cap_weight_delta": 0
+          "advance": 612,
+          "small_cap_weight_delta": 0,
+          "x_offset": 20
         },
         {
           "unicode": 89,
           "glyph_name": "Y",
           "file": "U+0059_Y.svg",
-          "advance": 562,
-          "small_cap_weight_delta": 0
+          "advance": 601,
+          "small_cap_weight_delta": 0,
+          "x_offset": 18
         },
         {
           "unicode": 90,
@@ -1358,8 +1386,9 @@
           "unicode": 194,
           "glyph_name": "Acircumflex",
           "file": "U+00C2_Acircumflex.svg",
-          "advance": 633,
-          "small_cap_weight_delta": 0
+          "advance": 660,
+          "small_cap_weight_delta": 0,
+          "x_offset": 17
         },
         {
           "unicode": 206,
@@ -1373,6 +1402,13 @@
           "glyph_name": "Ucircumflex",
           "file": "U+00DB_Ucircumflex.svg",
           "advance": 713,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 330,
+          "glyph_name": "Eng",
+          "file": "U+014A_Eng.svg",
+          "advance": 741,
           "small_cap_weight_delta": 0
         },
         {
@@ -1393,7 +1429,7 @@
           "unicode": 99,
           "glyph_name": "c",
           "file": "U+0063_c.svg",
-          "advance": 468,
+          "advance": 490,
           "small_cap_weight_delta": 0
         },
         {
@@ -1414,8 +1450,9 @@
           "unicode": 102,
           "glyph_name": "f",
           "file": "U+0066_f.svg",
-          "advance": 398,
-          "small_cap_weight_delta": 0
+          "advance": 409,
+          "small_cap_weight_delta": 0,
+          "x_offset": 5
         },
         {
           "unicode": 103,
@@ -1449,7 +1486,7 @@
           "unicode": 107,
           "glyph_name": "k",
           "file": "U+006B_k.svg",
-          "advance": 522,
+          "advance": 540,
           "small_cap_weight_delta": 0
         },
         {
@@ -1498,7 +1535,7 @@
           "unicode": 114,
           "glyph_name": "r",
           "file": "U+0072_r.svg",
-          "advance": 408,
+          "advance": 440,
           "small_cap_weight_delta": 0
         },
         {
@@ -1512,8 +1549,9 @@
           "unicode": 116,
           "glyph_name": "t",
           "file": "U+0074_t.svg",
-          "advance": 352,
-          "small_cap_weight_delta": 0
+          "advance": 362,
+          "small_cap_weight_delta": 0,
+          "x_offset": 5
         },
         {
           "unicode": 117,
@@ -1526,29 +1564,33 @@
           "unicode": 118,
           "glyph_name": "v",
           "file": "U+0076_v.svg",
-          "advance": 506,
-          "small_cap_weight_delta": 0
+          "advance": 533,
+          "small_cap_weight_delta": 0,
+          "x_offset": 15
         },
         {
           "unicode": 119,
           "glyph_name": "w",
           "file": "U+0077_w.svg",
-          "advance": 766,
-          "small_cap_weight_delta": 0
+          "advance": 778,
+          "small_cap_weight_delta": 0,
+          "x_offset": 2
         },
         {
           "unicode": 120,
           "glyph_name": "x",
           "file": "U+0078_x.svg",
-          "advance": 516,
-          "small_cap_weight_delta": 0
+          "advance": 531,
+          "small_cap_weight_delta": 0,
+          "x_offset": 7
         },
         {
           "unicode": 121,
           "glyph_name": "y",
           "file": "U+0079_y.svg",
-          "advance": 508,
-          "small_cap_weight_delta": 0
+          "advance": 535,
+          "small_cap_weight_delta": 0,
+          "x_offset": 15
         },
         {
           "unicode": 122,
@@ -1561,7 +1603,7 @@
           "unicode": 231,
           "glyph_name": "ccedilla",
           "file": "U+00E7_ccedilla.svg",
-          "advance": 468,
+          "advance": 490,
           "small_cap_weight_delta": 0
         },
         {
@@ -1610,13 +1652,21 @@
           "unicode": 238,
           "glyph_name": "icircumflex",
           "file": "U+00EE_icircumflex.svg",
-          "advance": 252,
-          "small_cap_weight_delta": 0
+          "advance": 284,
+          "small_cap_weight_delta": 0,
+          "x_offset": 16
         },
         {
           "unicode": 251,
           "glyph_name": "ucircumflex",
           "file": "U+00FB_ucircumflex.svg",
+          "advance": 603,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 331,
+          "glyph_name": "eng",
+          "file": "U+014B_eng.svg",
           "advance": 603,
           "small_cap_weight_delta": 0
         },
@@ -1729,7 +1779,7 @@
           "unicode": 38,
           "glyph_name": "ampersand",
           "file": "U+0026_ampersand.svg",
-          "advance": 722,
+          "advance": 742,
           "small_cap_weight_delta": 0
         },
         {
@@ -1996,6 +2046,13 @@
           "glyph_name": "perthousand",
           "file": "U+2030_perthousand.svg",
           "advance": 1148,
+          "small_cap_weight_delta": 0
+        },
+        {
+          "unicode": 8282,
+          "glyph_name": "uni205A",
+          "file": "U+205A_uni205A.svg",
+          "advance": 320,
           "small_cap_weight_delta": 0
         },
         {

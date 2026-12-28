@@ -1,29 +1,37 @@
 #!/usr/bin/env bash
-set -e
+set -euo pipefail
 
-PROJECT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-echo "🚀 Building Bengutas fonts from src/glyphs/ (Multi-SVG)..."
+cd "$(dirname "${BASH_SOURCE[0]}")"
+install_fonts=false
+sync_projects=false
+for option in "$@"; do
+  case "$option" in
+    --install) install_fonts=true ;;
+    --sync) sync_projects=true ;;
+    *) echo "Usage: ./build.sh [--install] [--sync]" >&2; exit 2 ;;
+  esac
+done
 
-fontforge -lang=py -script "$PROJECT_DIR/src/build.py"
+fontforge -lang=py -script src/build.py
 
-echo "📦 Packaging distribution archive..."
-cd "$PROJECT_DIR"
-zip -q -r docs/bengutas-fonts.zip dist/
-cp docs/bengutas-fonts.zip ~/Desktop/SteppeKingsSans_Fonts.zip 2>/dev/null || true
+# Build a fresh archive. Updating an existing zip retains obsolete files.
+bundle_dir="$(mktemp -d docs/.bundle.XXXXXXXX)"
+trap 'rm -f "$bundle_dir/bengutas-fonts.zip"; rmdir "$bundle_dir"' EXIT
+faces=(Bengutas{Display,DisplayTR,Sans}-{Regular,Bold})
+files=()
+for face in "${faces[@]}"; do
+  files+=("dist/ttf/$face.ttf" "dist/otf/$face.otf" "dist/web/$face.woff" "dist/web/$face.woff2")
+done
+zip -q -MM "$bundle_dir/bengutas-fonts.zip" "${files[@]}"
+mv "$bundle_dir/bengutas-fonts.zip" docs/bengutas-fonts.zip
+echo "Built ${#files[@]} font files and docs/bengutas-fonts.zip"
 
-echo "🔄 Updating system fonts (~/.local/share/fonts/Bengutas/)..."
-mkdir -p ~/.local/share/fonts/Bengutas
-cp "$PROJECT_DIR"/dist/ttf/* ~/.local/share/fonts/Bengutas/
-fc-cache -f ~/.local/share/fonts/Bengutas/ >/dev/null 2>&1 || true
-
-if [ -d "$PROJECT_DIR/../SteppeKings/Assets/UI/Fonts" ]; then
-  echo "🎮 Updating Unity project fonts..."
-  cp "$PROJECT_DIR"/dist/ttf/* "$PROJECT_DIR/../SteppeKings/Assets/UI/Fonts/"
+if "$install_fonts"; then
+  target="${XDG_DATA_HOME:-$HOME/.local/share}/fonts/Bengutas"
+  mkdir -p "$target"
+  cp dist/ttf/Bengutas{Display,DisplayTR,Sans}-{Regular,Bold}.ttf "$target/"
+  fc-cache -f "$target"
 fi
-
-if [ -d "$PROJECT_DIR/../SteppeKingsWeb/public/fonts" ]; then
-  echo "🌐 Updating SteppeKingsWeb fonts..."
-  cp "$PROJECT_DIR"/dist/web/* "$PROJECT_DIR/../SteppeKingsWeb/public/fonts/"
+if "$sync_projects"; then
+  ./sync.sh
 fi
-
-echo "✨ All fonts successfully compiled, packaged, and installed!"
