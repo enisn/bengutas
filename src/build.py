@@ -197,6 +197,10 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
 
                 source = locl_entry if is_display and u == 0x69 and turkish_default else entry
                 svg_path = os.path.join(family_glyphs_dir, source["file"])
+                # Narrow Regular advances can have a different optical center in Bold.
+                x_offset = source.get("x_offset", 0)
+                if is_bold:
+                    x_offset = source.get("bold_x_offset", x_offset)
                 import_svg_glyph(
                     font=font,
                     unicode_val=u,
@@ -205,9 +209,9 @@ def compile_family(family_key, metrics, kerning, is_display=False, turkish_defau
                     adv=int(source["advance"]),
                     is_bold=is_bold,
                     bold_weight_delta=bold_weight_delta,
-                    bold_advance_delta=bold_advance_delta,
+                    bold_advance_delta=int(source.get("bold_advance_delta", bold_advance_delta)),
                     sc_weight_delta=int(source.get("small_cap_weight_delta", 0)),
-                    x_offset=int(source.get("x_offset", 0)),
+                    x_offset=int(x_offset),
                 )
                 present_glyphs.add(gname)
 

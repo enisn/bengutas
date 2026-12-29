@@ -2,6 +2,12 @@
 
 Font versions follow the OpenType `head.fontRevision` convention: `3.000` is released as tag `v3.0.0`.
 
+## 3.101 (v3.1.1) — 2026-12-29
+
+- Restored the 3.0.0 advances for Sans Regular and Display Regular Î and î. The existing Bold advances stay in place through per-glyph overrides.
+- Shortened the Sans T crossbar and added spacing to close pairs such as TT, rt and ry. This keeps the 3.1.0 collision fixes while reducing line breaks in short labels.
+- Balanced VA, AV and related diagonal pairs in Display, Display TR and Sans. Added regression tests for diagonal spacing, tight pairs and four titles that wrapped in 3.1.0.
+
 ## 3.100 (v3.1.0) — 2026-12-28
 
 - Joined the cedillas on Display Ç, Ş, ç and ş and cleaned up the dollar sign. Separated the circumflex from Sans î in Bold.
