@@ -8,7 +8,7 @@
   <a href="https://opensource.org/licenses/OFL-1.1"><img src="https://img.shields.io/badge/License-OFL_1.1-amber.svg" alt="License: OFL-1.1"></a>
   <a href="https://enisn.github.io/bengutas/"><img src="https://img.shields.io/badge/Live_Specimen-GitHub_Pages-brightgreen.svg" alt="Online Specimen"></a>
   <a href="#installation-and-web-integration"><img src="https://img.shields.io/badge/Formats-TTF_|_OTF_|_WOFF_|_WOFF2-blue.svg" alt="Formats"></a>
-  <a href="#dual-family-typeface-architecture"><img src="https://img.shields.io/badge/Version-v3.1.0_(Bengü_Stela_Edition)-orange.svg" alt="Version v3.1.0"></a>
+  <a href="#dual-family-typeface-architecture"><img src="https://img.shields.io/badge/Version-v3.1.1_(Bengü_Stela_Edition)-orange.svg" alt="Version v3.1.1"></a>
 </p>
 
 **Bengü Taş** (*Bengutas*) is a pair of open-source Latin typefaces inspired by the eighth-century inscriptions of Kül Tigin, Bilge Khagan and Tonyukuk. V3, *Bengü Stela*, combines tall capitals, curved strokes, projecting stems and angled terminals. Both families include Turkish letters, Ŋ and ŋ for transliteration, and the two-dot word divider ⁚ (U+205A).
@@ -157,7 +157,9 @@ Run `./build.sh` with Bash, FontForge with Python and WOFF2 support, and Info-ZI
 
 ### Spacing and shaping
 
-`src/metrics.json` supplies the advance and an optional `x_offset` for positioning the outline. The compiler centers the weight expansion, then applies the final advance. Bold adds 26 units in Display and 30 in Sans, with separate space widths. For example, Display A advances 575 units in Regular and 601 in Bold.
+`src/metrics.json` supplies the advance and an optional `x_offset` for positioning the outline. The compiler centers the weight expansion, then applies the final advance. Bold adds 26 units in Display and 30 in Sans by default, with separate space widths. Display A advances 575 units in Regular and 601 in Bold.
+
+Individual glyphs can override the family increment with `bold_advance_delta` and replace `x_offset` with `bold_x_offset` before centering. These overrides preserve the 3.1.0 Bold widths when restoring narrower Regular advances. Pair-specific adjustments live in `src/kerning.json`.
 
 `src/kerning.json` supplies the GPOS pairs. TTF files also include legacy kerning for encoded glyphs. The unencoded Turkish alternate in Display uses GPOS. OpenType `ccmp` prevents duplicate dots on decomposed i.
 

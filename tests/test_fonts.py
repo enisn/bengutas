@@ -42,6 +42,14 @@ def ink_rows(face, char):
     return rows
 
 
+def ink_gap(face, pair):
+    """Smallest horizontal ink separation, including the shaped pair adjustment."""
+    a, b = pair
+    origin = face.getlength(pair) - face.getlength(b)
+    left, right = ink_rows(face, a), ink_rows(face, b)
+    return min(origin + right[y][0] - left[y][1] for y in left.keys() & right.keys())
+
+
 class FontTests(unittest.TestCase):
     def test_coverage_and_widths(self):
         for family, key, weight, path in binaries():
@@ -61,11 +69,11 @@ class FontTests(unittest.TestCase):
                 self.assertEqual(font["head"].unitsPerEm, METRICS["units_per_em"])
                 self.assertLessEqual(font["head"].yMax, font["OS/2"].usWinAscent)
                 self.assertGreaterEqual(font["head"].yMin, -font["OS/2"].usWinDescent)
-                delta = config["bold_advance_delta"] if weight == "Bold" else 0
                 if family == "DisplayTR":
                     glyphs["i"] = glyphs.pop("i.loclTRK")
                 for name, glyph in glyphs.items():
-                    self.assertEqual(font["hmtx"][name][0], glyph["advance"] + delta, name)
+                    extra = glyph.get("bold_advance_delta", config["bold_advance_delta"]) if weight == "Bold" else 0
+                    self.assertEqual(font["hmtx"][name][0], glyph["advance"] + extra, name)
                 for code in (32, 160, 0x307):
                     expected = 0 if code == 0x307 else config["space_width"][weight.lower()]
                     self.assertEqual(font["hmtx"][cmap[code]][0], expected)
@@ -116,14 +124,37 @@ class FontTests(unittest.TestCase):
         for weight in ("Regular", "Bold"):
             path = ROOT / f"dist/ttf/BengutasSans-{weight}.ttf"
             face = ImageFont.truetype(str(path), METRICS["units_per_em"])
-            for pair in ("TT", "rt", "ry", "QJ", "Qj", "qJ", "(J", "[J", "îî", "AA"):
+            for pair in ("TT", "rt", "ry", "QJ", "Qj", "qJ", "(J", "[J", "îî", "AA", "&/"):
                 with self.subTest(weight=weight, pair=pair):
-                    a, b = pair
-                    origin = face.getlength(pair) - face.getlength(b)
-                    left, right = ink_rows(face, a), ink_rows(face, b)
-                    gap = min(origin + right[y][0] - left[y][1]
-                              for y in left.keys() & right.keys())
+                    gap = ink_gap(face, pair)
                     self.assertGreater(gap, 0)
+                    if pair in ("TT", "rt", "ry", "AA"):
+                        self.assertGreaterEqual(gap, 16)
+
+    def test_diagonal_spacing(self):
+        for _, _, _, path in binaries():
+            if path.suffix != ".ttf":
+                continue
+            with self.subTest(file=path.name):
+                face = ImageFont.truetype(str(path), 1000, layout_engine=ImageFont.Layout.RAQM)
+                gaps = [ink_gap(face, pair) for pair in ("VA", "AV", "VÂ", "ÂV")]
+                self.assertGreaterEqual(min(gaps), 100)
+                self.assertLessEqual(max(gaps), 180)
+                self.assertLessEqual(max(gaps) - min(gaps), 10)
+                self.assertLess(face.getlength("SAVAŞ"), face.getlength("SAVAŞ", features=["-kern"]))
+
+    def test_sans_regular_line_widths(self):
+        # Reference widths from 3.0.0 for titles that gained a line in 3.1.0.
+        path = ROOT / "dist/ttf/BengutasSans-Regular.ttf"
+        face = ImageFont.truetype(str(path), 1000, layout_engine=ImageFont.Layout.RAQM)
+        for title, width in (
+            ("Bone Through Leather", 10377),
+            ("The Long Winter Trail", 9848),
+            ("The Mountain Pass Vigil", 10957),
+            ("Ulu Bozkır (Main Theme)", 11299),
+        ):
+            with self.subTest(title=title):
+                self.assertAlmostEqual(face.getlength(title), width, delta=1)
 
     def test_specimen_and_download(self):
         page = (ROOT / "docs/index.html").read_text()
